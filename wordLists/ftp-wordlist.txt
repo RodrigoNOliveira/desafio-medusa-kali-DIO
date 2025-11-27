@@ -1,0 +1,5 @@
+msfadmin
+12345
+123456
+toor
+password
